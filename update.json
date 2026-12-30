@@ -1,8 +1,8 @@
 {
   "ok": true,
   "file": "walk_dll.dll",
-  "size": 8093696,
-  "sha256": "f8cb3aa48819db28aa3fbc1c9f1616a317b50483d8500007fedc59e4fa3d964c",
+  "size": 8093184,
+  "sha256": "2995d4ac5f348dc4f99c2a88732874b428618c2a332cc8471dd75ccfc517e904",
   "url": "https://raw.githubusercontent.com/iskakahora-commits/opportunity/main/walk_dll.dll",
-  "updated_unix": 1798590005
+  "updated_unix": 1798590136
 }
